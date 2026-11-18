@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Metriza 4.2.0 — Novidades da versão</title>
+<title>Metriza 4.3.0 — Novidades da versão</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22tealGrad%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%232dd4bf%22%20%2F%3E%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%230d9488%22%20%2F%3E%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%0A%20%20%3Crect%20x%3D%2215%22%20y%3D%2230%22%20width%3D%2270%22%20height%3D%2245%22%20rx%3D%228%22%20fill%3D%22none%22%20stroke%3D%22%230f172a%22%20stroke-width%3D%226%22%20%2F%3E%0A%20%20%0A%20%20%3Cpath%20d%3D%22M%2025%2060%20L%2040%2045%20L%2055%2055%20L%2075%2030%22%20fill%3D%22none%22%20stroke%3D%22url%28%23tealGrad%29%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%0A%20%20%0A%20%20%3Ccircle%20cx%3D%2280%22%20cy%3D%2220%22%20r%3D%228%22%20fill%3D%22url%28%23tealGrad%29%22%2F%3E%0A%3C%2Fsvg%3E%0A" />
-<meta name="description" content="O Dashboard de Metas mostra o ritmo diário e semanal necessário para bater as metas, e o Gerenciamento de Metas ganha metas de ganho por MRR, ARR e valor de contrato. Conheça a versão 4.2.0 do Metriza." />
+<meta name="description" content="O Comparativo de Funis coloca os funis lado a lado e mostra a conversão mês a mês, e o Gerencial 2 de Vendas passa a listar os negócios em proposta. Conheça a versão 4.3.0 do Metriza." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -51,7 +51,7 @@
   <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <div class="h-16 flex items-center justify-between gap-4">
-        <a href="#versao-4-2-0" class="flex items-center gap-2.5 shrink-0">
+        <a href="#versao-4-3-0" class="flex items-center gap-2.5 shrink-0">
           <span class="w-9 h-9 block">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Metriza">
               <defs>
@@ -69,13 +69,16 @@
 
         <div class="flex items-center gap-3">
           <span class="hidden sm:inline-flex items-center gap-1.5 bg-sky-100 text-sky-800 font-mono text-xs font-semibold px-2.5 py-1 rounded-lg">
-            v4.2.0
+            v4.3.0
           </span>
         </div>
       </div>
 
       <!-- Abas de navegação -->
       <nav id="abas" aria-label="Novidades da versão" class="no-scrollbar -mb-px flex items-center gap-6 overflow-x-auto">
+        <a href="#versao-4-3-0" class="tab-link whitespace-nowrap py-3 text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">
+          Versão 4.3.0
+        </a>
         <a href="#versao-4-2-0" class="tab-link whitespace-nowrap py-3 text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors">
           Versão 4.2.0
         </a>
@@ -134,20 +137,20 @@
     </div>
   </header>
 
-  <!-- ================= VERSÃO 4.2.0 ================= -->
-  <section id="versao-4-2-0" class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16">
+  <!-- ================= VERSÃO 4.3.0 ================= -->
+  <section id="versao-4-3-0" class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16">
     <p class="font-mono text-xs font-semibold uppercase tracking-widest text-teal-700 mb-5">
-      Notas da versão · 10 de novembro de 2026
+      Notas da versão · 18 de novembro de 2026
     </p>
 
     <h1 class="font-display font-semibold display-tight text-slate-900 text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">
-      Versão 4.2.0
+      Versão 4.3.0
     </h1>
 
     <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl leading-relaxed">
-      O Dashboard de Metas passa a dizer quanto falta produzir por dia e por semana para fechar
-      o período no alvo. E quem separa mensalidade de valor avulso já pode cadastrar metas de
-      MRR, ARR e valor de contrato.
+      O Comparativo de Funis mostra, mês a mês, como cada funil vem convertendo e para onde a
+      conversão está indo. E o Gerencial 2 de Vendas passa a listar os negócios que chegaram
+      à proposta no período.
     </p>
 
     <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-4">
@@ -156,14 +159,15 @@
           Novidades
         </span>
         <h2 class="mt-4 font-display font-semibold text-slate-900 text-xl display-tight">
-          Ritmo necessário para fechar o período no alvo
+          Comparativo de Funis, mês a mês
         </h2>
         <ul class="mt-5 space-y-3">
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O Dashboard de Metas ganhou o card Ritmo necessário, que mostra quanto ainda falta produzir por dia e por semana para bater as metas do período</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>A conta é o gap consolidado dividido pelos dias úteis que ainda restam, de segunda a sexta, com o dia de hoje incluído; feriados não entram na conta</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O número sobe sozinho conforme o prazo encurta: uma meta de 12 reuniões ainda intocada depois da primeira semana deixa de pedir 0,6 por dia e passa a pedir 0,8</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Quando o gap é de valor, o ritmo vem em reais por dia e por semana; quando é de quantidade, vem em unidades, na mesma unidade do card Gap consolidado</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Com o gap já zerado, o card avisa que não há nada em aberto; sem dia útil restante no período, não há mais ritmo a cumprir</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>No menu lateral, a tela Comparativo de Funis coloca os funis da empresa lado a lado e mostra a conversão de cada um, mês a mês, no período escolhido</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O comparativo abre com os últimos três meses e aceita até doze; dá para trocar o mês inicial e o final e marcar quais funis entram na comparação</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Para cada funil, os cards trazem a conversão geral do último mês, as entradas no topo, as saídas na base e os negócios perdidos, sempre com a variação sobre o mês anterior</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>A tabela Etapas mês a mês mostra quanto passou por cada etapa, a conversão sobre a etapa anterior e a variação em relação ao mês anterior</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Cada funil recebe a marcação Melhorando, Piorando ou Sem variação relevante: a tela só aponta uma direção quando a diferença é grande o bastante para não ser oscilação do acaso, e avisa Dados insuficientes quando o período é curto ou o funil tem poucos negócios</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>A tela também abre em modo apresentação, como os demais dashboards, e fica disponível para o perfil de gerente</li>
         </ul>
       </div>
 
@@ -172,14 +176,12 @@
           Novidades
         </span>
         <h2 class="mt-4 font-display font-semibold text-slate-900 text-xl display-tight">
-          Metas de ganho por MRR, ARR e valor de contrato
+          Negócios em proposta no Gerencial 2 de Vendas
         </h2>
         <ul class="mt-5 space-y-3">
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Em Gerenciamento de Metas, a lista de métricas ganhou Ganho: MRR, Ganho: ARR, Ganho: Receita do 1º mês, Ganho: Receita do 1º ano e Ganho: Valor total dos contratos</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Em vez de olhar o valor cheio do negócio, a meta passa a acompanhar a visão de valor que o time usa para cobrar: a mensalidade, o ano de contrato ou o contrato inteiro</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Essas métricas medem reais, então o tipo da meta já fica em Valor (R$) ao escolher uma delas</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Como contam negócio ganho, só podem ser cadastradas nos funis de Vendas, e a lista de funis já mostra apenas esses</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Disponível nas empresas que usam o Moskit, que é onde a descrição do produto no CRM separa o que é recorrente do que é cobrado uma vez só</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>No dashboard Gerencial 2 de Vendas, a tabela de motivos de perda de reunião marcada deu lugar ao bloco Negócios em Proposta</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>A lista mostra empresa, vendedor, valor e data de cada negócio que passou pela fase de proposta no período, em páginas de dez itens</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Os motivos de perda em Proposta e em Negociação continuam na mesma tela, logo ao lado</li>
         </ul>
       </div>
 
@@ -191,8 +193,8 @@
           O que ficou melhor
         </h2>
         <ul class="mt-5 space-y-3">
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>No cadastro de metas, o campo Valor Alvo não começa mais com um zero preso à esquerda do que você digita: ele aparece vazio, com o 0 apenas como indicação</li>
-          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O que você digita é mantido como foi escrito enquanto preenche o formulário, sem o campo reescrever o número sozinho</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>No dashboard Operacional de Vendas, as metas de ganho e as metas de valor — MRR, ARR, 1º mês, 1º ano e contrato total — voltaram a aparecer entre os cards de meta</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O card da meta aparece mesmo quando não há nenhuma venda registrada no período, mostrando o alvo com o progresso zerado em vez de sumir da tela</li>
         </ul>
       </div>
     </div>
@@ -206,6 +208,72 @@
       Versões anteriores
     </p>
   </div>
+
+  <!-- ================= VERSÃO 4.2.0 ================= -->
+  <section id="versao-4-2-0" class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16">
+    <p class="font-mono text-xs font-semibold uppercase tracking-widest text-teal-700 mb-5">
+      Notas da versão · 10 de novembro de 2026
+    </p>
+
+    <h2 class="font-display font-semibold display-tight text-slate-900 text-4xl sm:text-5xl lg:text-6xl leading-[1.05] max-w-3xl">
+      Versão 4.2.0
+    </h2>
+
+    <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-2xl leading-relaxed">
+      O Dashboard de Metas passa a dizer quanto falta produzir por dia e por semana para fechar
+      o período no alvo. E quem separa mensalidade de valor avulso já pode cadastrar metas de
+      MRR, ARR e valor de contrato.
+    </p>
+
+    <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-4">
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-6 sm:p-8">
+        <span class="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-700 text-xs font-semibold px-2.5 py-1 rounded-lg">
+          Novidades
+        </span>
+        <h3 class="mt-4 font-display font-semibold text-slate-900 text-xl display-tight">
+          Ritmo necessário para fechar o período no alvo
+        </h3>
+        <ul class="mt-5 space-y-3">
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O Dashboard de Metas ganhou o card Ritmo necessário, que mostra quanto ainda falta produzir por dia e por semana para bater as metas do período</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>A conta é o gap consolidado dividido pelos dias úteis que ainda restam, de segunda a sexta, com o dia de hoje incluído; feriados não entram na conta</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O número sobe sozinho conforme o prazo encurta: uma meta de 12 reuniões ainda intocada depois da primeira semana deixa de pedir 0,6 por dia e passa a pedir 0,8</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Quando o gap é de valor, o ritmo vem em reais por dia e por semana; quando é de quantidade, vem em unidades, na mesma unidade do card Gap consolidado</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Com o gap já zerado, o card avisa que não há nada em aberto; sem dia útil restante no período, não há mais ritmo a cumprir</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-6 sm:p-8">
+        <span class="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-700 text-xs font-semibold px-2.5 py-1 rounded-lg">
+          Novidades
+        </span>
+        <h3 class="mt-4 font-display font-semibold text-slate-900 text-xl display-tight">
+          Metas de ganho por MRR, ARR e valor de contrato
+        </h3>
+        <ul class="mt-5 space-y-3">
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Em Gerenciamento de Metas, a lista de métricas ganhou Ganho: MRR, Ganho: ARR, Ganho: Receita do 1º mês, Ganho: Receita do 1º ano e Ganho: Valor total dos contratos</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Em vez de olhar o valor cheio do negócio, a meta passa a acompanhar a visão de valor que o time usa para cobrar: a mensalidade, o ano de contrato ou o contrato inteiro</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Essas métricas medem reais, então o tipo da meta já fica em Valor (R$) ao escolher uma delas</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Como contam negócio ganho, só podem ser cadastradas nos funis de Vendas, e a lista de funis já mostra apenas esses</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>Disponível nas empresas que usam o Moskit, que é onde a descrição do produto no CRM separa o que é recorrente do que é cobrado uma vez só</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 shadow-sm p-6 sm:p-8">
+        <span class="inline-flex items-center gap-1.5 bg-sky-100 text-sky-800 text-xs font-semibold px-2.5 py-1 rounded-lg">
+          Melhorias e correções
+        </span>
+        <h3 class="mt-4 font-display font-semibold text-slate-900 text-xl display-tight">
+          O que ficou melhor
+        </h3>
+        <ul class="mt-5 space-y-3">
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>No cadastro de metas, o campo Valor Alvo não começa mais com um zero preso à esquerda do que você digita: ele aparece vazio, com o 0 apenas como indicação</li>
+          <li class="flex gap-3 text-sm text-slate-600"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-500 shrink-0"></span>O que você digita é mantido como foi escrito enquanto preenche o formulário, sem o campo reescrever o número sozinho</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-6xl mx-auto px-5 sm:px-8"><hr class="border-slate-200" /></div>
 
   <!-- ================= VERSÃO 4.1.0 ================= -->
   <section id="versao-4-1-0" class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-12 sm:pt-20 sm:pb-16">
